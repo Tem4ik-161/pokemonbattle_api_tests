@@ -1,58 +1,12 @@
-import requests
-import pytest
-
 from http import HTTPStatus
+import pytest
+from config.api_config import BASE_URL
 
-BASE_URL = 'https://api.pokemonbattle.ru/v2'
-TRAINER_TOKEN = {"trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"}
-
-@pytest.fixture(scope="session")
-def session():
-    s = requests.Session()
-    s.headers.update({'Content-Type': 'application/json'})
-    yield s
-    s.close()
-
-class TestTrainer:
-
-    def test__trainers__receiving_by_city(self, session):
-        """Ищем тренера по городу"""
-        response = session.get(
-            BASE_URL + "/trainers?city=Москва")
-        assert response.status_code == HTTPStatus.OK
-        body = response.json()
-        data = body['data']
-        for city in data:
-            city = city['city']
-            assert city == "Москва"
-
-    def test__trainers__receiving_by_ID(self, session):
-        """Поиск тренера по ID"""
-        response = session.get(
-            BASE_URL + "/trainers/50711")
-        assert response.status_code == HTTPStatus.OK
-        body = response.json()
-        assert body['id'] == "50711"
-
-    def test__trainers__receiving_by_city_and_desc_level(self, session):
-        """Проверка сортировки по убыванию и города тренера"""
-        response = session.get(
-            BASE_URL + "/trainers?city=Москва&sort=desc_level")
-        assert response.status_code == HTTPStatus.OK
-        body = response.json()
-        data = body['data']
-        all_levels = []
-        for levels in data:
-            levels = levels['level']
-            all_levels.append(levels)
-        assert all_levels == sorted(all_levels, reverse=True)
-        for city in data:
-            city = city['city']
-            assert city == "Москва"
 
 class TestPokemons:
     """Тесты эндпоинтов Pokemons"""
 
+    @pytest.mark.positive
     def test__pokemons__knockout_all(self, session):
         """Запрос всех покемонов тренера"""
         response = session.get(
@@ -69,7 +23,6 @@ class TestPokemons:
                 """Если покемон жив то отправляем его в нокаут"""
                 response = session.post(
                     BASE_URL + "/pokemons/knockout",
-                    headers = TRAINER_TOKEN,
                     json = {
                         "pokemon_id": id_pok,
                     })
@@ -83,12 +36,11 @@ class TestPokemons:
             status = pokemons['status']
             assert  status == 0
 
-
+    @pytest.mark.positive
     def test__pokemons__create_pokemon(self, session):
         """Создать покемона"""
         response = session.post(
             BASE_URL + "/pokemons",
-            headers = TRAINER_TOKEN,
             json = {
                   "name": "JIuka4yy1",
                   "photo_id": -1
@@ -99,7 +51,6 @@ class TestPokemons:
         """меняем имя"""
         response = session.patch(
             BASE_URL + "/pokemons",
-            headers = TRAINER_TOKEN,
             json = {
                 "pokemon_id": id_pokemon,
                 "name": "Pika",
@@ -115,3 +66,16 @@ class TestPokemons:
         body = response.json()
         name = body['name']
         assert name == "Pika"
+
+class TestFail:
+    @pytest.mark.negative
+    def test__pokemons__create_pokemon_fail_token(self, session):
+        """Создать покемона с неверным токеном"""
+        response = session.post(
+            BASE_URL + "/pokemons",
+            headers = {"trainer_token": "aaa"},
+            json = {
+                  "name": "JIuka4yy1",
+                  "photo_id": -1
+            })
+        assert response.status_code == HTTPStatus.UNAUTHORIZED
