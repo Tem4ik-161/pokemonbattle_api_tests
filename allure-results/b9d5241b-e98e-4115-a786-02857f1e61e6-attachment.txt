@@ -1,0 +1,378 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons?in_pokeball=1&per_page=60
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Mar 2026 16:26:57 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "4324",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "cf88035582291742b5dbd5636512932b"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "1351430",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 547,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351428",
+            "name": "Night Wolf",
+            "stage": "1",
+            "photo_id": 55,
+            "attack": 1,
+            "trainer_id": "59258",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351425",
+            "name": "Каркуша",
+            "stage": "1",
+            "photo_id": 75,
+            "attack": 2,
+            "trainer_id": "58943",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351423",
+            "name": "Киллербот",
+            "stage": "1",
+            "photo_id": 640,
+            "attack": 1,
+            "trainer_id": "58368",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351422",
+            "name": "Киллербот",
+            "stage": "1",
+            "photo_id": 424,
+            "attack": 2,
+            "trainer_id": "58368",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351421",
+            "name": "Bud",
+            "stage": "3",
+            "photo_id": 502,
+            "attack": 7,
+            "trainer_id": "58579",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351378",
+            "name": "swoobat",
+            "stage": "1",
+            "photo_id": 866,
+            "attack": 1,
+            "trainer_id": "59438",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351377",
+            "name": "skiploom",
+            "stage": "1",
+            "photo_id": 635,
+            "attack": 1,
+            "trainer_id": "59438",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351375",
+            "name": "omanyte",
+            "stage": "1",
+            "photo_id": 237,
+            "attack": 1,
+            "trainer_id": "59437",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351374",
+            "name": "wailord",
+            "stage": "1",
+            "photo_id": 26,
+            "attack": 1,
+            "trainer_id": "59437",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351373",
+            "name": "thundurus incarnate",
+            "stage": "1",
+            "photo_id": 52,
+            "attack": 1,
+            "trainer_id": "59436",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351372",
+            "name": "poochyena",
+            "stage": "1",
+            "photo_id": 863,
+            "attack": 1,
+            "trainer_id": "59436",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351371",
+            "name": "staryu",
+            "stage": "1",
+            "photo_id": 562,
+            "attack": 1,
+            "trainer_id": "59436",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351370",
+            "name": "alakazam",
+            "stage": "1",
+            "photo_id": 868,
+            "attack": 1,
+            "trainer_id": "58252",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351365",
+            "name": "Киллербот",
+            "stage": "1",
+            "photo_id": 8,
+            "attack": 2,
+            "trainer_id": "58368",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351317",
+            "name": "carvanha",
+            "stage": "2",
+            "photo_id": 372,
+            "attack": 3,
+            "trainer_id": "59424",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351313",
+            "name": "wobbuffet",
+            "stage": "1",
+            "photo_id": 486,
+            "attack": 2,
+            "trainer_id": "59423",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351307",
+            "name": "Clifton",
+            "stage": "1",
+            "photo_id": 228,
+            "attack": 2,
+            "trainer_id": "52406",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351291",
+            "name": "Melyssa",
+            "stage": "2",
+            "photo_id": 123,
+            "attack": 3,
+            "trainer_id": "58124",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351288",
+            "name": "Gebi",
+            "stage": "3",
+            "photo_id": 791,
+            "attack": 7,
+            "trainer_id": "58579",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351285",
+            "name": "Искра",
+            "stage": "3",
+            "photo_id": 400,
+            "attack": 7,
+            "trainer_id": "58410",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351252",
+            "name": "jellicent",
+            "stage": "2",
+            "photo_id": 67,
+            "attack": 3,
+            "trainer_id": "59412",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351245",
+            "name": "chatot",
+            "stage": "2",
+            "photo_id": 998,
+            "attack": 3,
+            "trainer_id": "59410",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351242",
+            "name": "nidoran m",
+            "stage": "2",
+            "photo_id": 609,
+            "attack": 3,
+            "trainer_id": "59409",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351228",
+            "name": "Снупи",
+            "stage": "3",
+            "photo_id": 671,
+            "attack": 7,
+            "trainer_id": "58410",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351223",
+            "name": "Кусака",
+            "stage": "2",
+            "photo_id": 991,
+            "attack": 4,
+            "trainer_id": "58897",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351107",
+            "name": "Gebi",
+            "stage": "3",
+            "photo_id": 791,
+            "attack": 7,
+            "trainer_id": "58579",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351076",
+            "name": "Brannon",
+            "stage": "2",
+            "photo_id": 877,
+            "attack": 4,
+            "trainer_id": "49039",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1351066",
+            "name": "dubwool",
+            "stage": "3",
+            "photo_id": 93,
+            "attack": 6,
+            "trainer_id": "58120",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1350978",
+            "name": "furfrou",
+            "stage": "2",
+            "photo_id": 384,
+            "attack": 3,
+            "trainer_id": "59395",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1350976",
+            "name": "deerling",
+            "stage": "2",
+            "photo_id": 113,
+            "attack": 3,
+            "trainer_id": "56860",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1350088",
+            "name": "fomantis",
+            "stage": "2",
+            "photo_id": 605,
+            "attack": 4,
+            "trainer_id": "59262",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1349678",
+            "name": "spidops",
+            "stage": "2",
+            "photo_id": 77,
+            "attack": 3,
+            "trainer_id": "59206",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1349276",
+            "name": "Землекоп",
+            "stage": "2",
+            "photo_id": 916,
+            "attack": 3,
+            "trainer_id": "58412",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1348065",
+            "name": "wormadam plant",
+            "stage": "1",
+            "photo_id": 135,
+            "attack": 1,
+            "trainer_id": "46853",
+            "status": 1,
+            "in_pokeball": 1
+        }
+    ],
+    "next_page": false
+}

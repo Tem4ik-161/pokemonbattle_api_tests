@@ -1,0 +1,28 @@
+Request:
+URL: https://lavka.pokemonbattle.ru/payments
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "212",
+    "Content-Type": "application/json"
+}
+Body:"{\"order_type\": \"premium\", \"details\": {\"days\": \"12\", \"card_number\": \"123\", \"card_name\": \"\\u041f\\u043e\\u0447\\u0435\\u043c\\u0443\\u0447\\u043a\\u0430\", \"card_actual\": \"10/28\", \"card_cvv\": \"125\", \"secure_code\": \"56456\"}}"
+
+Response: 
+Status code: 400
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:22:40 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "90",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "b2d89f103310711c6e5c2bc560b67e73"
+}
+Body: {
+    "status": "error",
+    "message": "Некорректная длина номера карты"
+}

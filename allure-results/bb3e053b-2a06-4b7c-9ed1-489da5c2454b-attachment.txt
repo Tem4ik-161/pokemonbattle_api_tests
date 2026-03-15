@@ -1,0 +1,28 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "41",
+    "Content-Type": "application/json"
+}
+Body:"{\"pokemon_id\": \"1326000\", \"name\": \"Pika\"}"
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sat, 14 Feb 2026 10:38:32 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "88",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "a67da32a9e7b9fd2d7a1a97683e1818d"
+}
+Body: {
+    "message": "Информация о покемоне обновлена",
+    "id": "1326000"
+}

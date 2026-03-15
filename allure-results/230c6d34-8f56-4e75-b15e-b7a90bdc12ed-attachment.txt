@@ -1,0 +1,628 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons?trainer_id=50711&per_page=60
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:24:07 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "7315",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "8917e57313f533ecc01f4539a1edce39"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "1326867",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 162,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326866",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 469,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326865",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 22,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326864",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 755,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326863",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 103,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326862",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 367,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326861",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 596,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326860",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 610,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326859",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 997,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326858",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 172,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326857",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 870,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1326000",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 647,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325999",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 489,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325997",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 13,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325996",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 837,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325995",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 843,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325994",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 239,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325993",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 809,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325992",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 756,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325933",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 650,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325932",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 735,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1325929",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 763,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324555",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 404,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324549",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 192,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324543",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 693,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324538",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 278,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324535",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 881,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324533",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 950,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324532",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 418,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324525",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 461,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324524",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 308,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324523",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 949,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324522",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 295,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324507",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 488,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324506",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 222,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324499",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 117,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324495",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 374,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324486",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 448,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324483",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 949,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324482",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 568,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324480",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 180,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1324479",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 311,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322457",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 893,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322456",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 458,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322454",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 918,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322453",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 860,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322452",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 688,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322451",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 835,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322450",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 330,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322447",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 362,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322446",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 89,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322445",
+            "name": "Pika",
+            "stage": "1",
+            "photo_id": 574,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322444",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 161,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322443",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 714,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322442",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 190,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322439",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 351,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322438",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 525,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322437",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 386,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322435",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 867,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        },
+        {
+            "id": "1322433",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 609,
+            "attack": 2,
+            "trainer_id": "50711",
+            "status": 0,
+            "in_pokeball": 0
+        }
+    ],
+    "next_page": true
+}

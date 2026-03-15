@@ -1,0 +1,28 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/trainers/add_pokeball
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "25",
+    "Content-Type": "application/json"
+}
+Body:"{\"pokemon_id\": \"1351430\"}"
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Mar 2026 16:26:57 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "74",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "cf0333ec24977bb7a28d22804cc461ce"
+}
+Body: {
+    "message": "Покемон пойман в покебол",
+    "id": "1351430"
+}

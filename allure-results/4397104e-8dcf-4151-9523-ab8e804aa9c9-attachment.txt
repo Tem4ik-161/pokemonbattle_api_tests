@@ -1,0 +1,30 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/battle
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "64",
+    "Content-Type": "application/json"
+}
+Body:"{\"attacking_pokemon\": \"1326863\", \"defending_pokemon\": \"1326853\"}"
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:21:43 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "134",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "8b5e2ae184a67a8b853a83f2dcc7ff2a"
+}
+Body: {
+    "message": "Битва проведена",
+    "result": "Твой покемон победил",
+    "battle_limit": "4 из 50",
+    "id": "988109"
+}

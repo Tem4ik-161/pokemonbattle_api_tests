@@ -1,0 +1,26 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons1326857
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 404
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:18:52 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "40",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "6d521a4cc7f18319d08def5c0301f8d2"
+}
+Body: {
+    "status": "error",
+    "message": "Not Found"
+}

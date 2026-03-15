@@ -1,0 +1,28 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "38",
+    "Content-Type": "application/json"
+}
+Body:"{\"name\": \"Winner one\", \"photo_id\": -1}"
+
+Response: 
+Status code: 201
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:22:38 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "56",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "7e8d4f6b1943038139e22f84fe51ed38"
+}
+Body: {
+    "message": "Покемон создан",
+    "id": "1326865"
+}

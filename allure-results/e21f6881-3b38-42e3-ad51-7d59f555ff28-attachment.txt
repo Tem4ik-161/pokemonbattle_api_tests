@@ -1,0 +1,1894 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/battle?per_page=60
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:19:25 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "28797",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "cf95068aaa0762f844fee44091214765"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "988106",
+            "date": "2026-02-15 08:18:52+00:00",
+            "winner": "1326857",
+            "loser": "1326856",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326857",
+            "trainer_winner_id": "50711",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 1326857,
+                "name": "Winner one",
+                "stage": "1",
+                "photo_id": 870,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "50711",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326856,
+                "name": "durant",
+                "stage": "1",
+                "photo_id": 236,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988105",
+            "date": "2026-02-15 08:17:52+00:00",
+            "winner": "1326856",
+            "loser": "1326784",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326856",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "55970",
+            "winner_pokemon": {
+                "id": 1326856,
+                "name": "durant",
+                "stage": "1",
+                "photo_id": 236,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326784,
+                "name": "trevenant",
+                "stage": "1",
+                "photo_id": 524,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55970",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988104",
+            "date": "2026-02-15 08:07:51+00:00",
+            "winner": "1326855",
+            "loser": "1326785",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326855",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "55970",
+            "winner_pokemon": {
+                "id": 1326855,
+                "name": "volbeat",
+                "stage": "1",
+                "photo_id": 884,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "33560",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326785,
+                "name": "snom",
+                "stage": "1",
+                "photo_id": 809,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55970",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988103",
+            "date": "2026-02-15 07:57:50+00:00",
+            "winner": "1326786",
+            "loser": "1326838",
+            "loser_attack": "3",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326838",
+            "trainer_winner_id": "55971",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 1326786,
+                "name": "gible",
+                "stage": "1",
+                "photo_id": 74,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "55971",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326838,
+                "name": "kubfu",
+                "stage": "2",
+                "photo_id": 60,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988102",
+            "date": "2026-02-15 07:47:50+00:00",
+            "winner": "1326787",
+            "loser": "1326854",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326854",
+            "trainer_winner_id": "55971",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 1326787,
+                "name": "lopunny",
+                "stage": "1",
+                "photo_id": 852,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "55971",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326854,
+                "name": "tyrantrum",
+                "stage": "1",
+                "photo_id": 1008,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988101",
+            "date": "2026-02-15 07:37:49+00:00",
+            "winner": "1326838",
+            "loser": "1326788",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "1326838",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "55971",
+            "winner_pokemon": {
+                "id": 1326838,
+                "name": "kubfu",
+                "stage": "2",
+                "photo_id": 60,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326788,
+                "name": "dunsparce",
+                "stage": "1",
+                "photo_id": 544,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55971",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988100",
+            "date": "2026-02-15 07:27:48+00:00",
+            "winner": "1326820",
+            "loser": "1326851",
+            "loser_attack": "3",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326851",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 1326820,
+                "name": "Gerard",
+                "stage": "1",
+                "photo_id": 344,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "55498",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326851,
+                "name": "igglybuff",
+                "stage": "2",
+                "photo_id": 556,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988099",
+            "date": "2026-02-15 07:21:53+00:00",
+            "winner": "1326853",
+            "loser": "1326840",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326853",
+            "trainer_winner_id": "55972",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326853,
+                "name": "dragonair",
+                "stage": "1",
+                "photo_id": 830,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "55972",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326840,
+                "name": "Nicklaus",
+                "stage": "1",
+                "photo_id": 784,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988098",
+            "date": "2026-02-15 07:17:48+00:00",
+            "winner": "1326851",
+            "loser": "1326849",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "1326851",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326851,
+                "name": "igglybuff",
+                "stage": "2",
+                "photo_id": 556,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326849,
+                "name": "Nichole",
+                "stage": "1",
+                "photo_id": 523,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988097",
+            "date": "2026-02-15 07:07:47+00:00",
+            "winner": "1326851",
+            "loser": "1326852",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326851",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "41468",
+            "winner_pokemon": {
+                "id": 1326851,
+                "name": "igglybuff",
+                "stage": "2",
+                "photo_id": 556,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326852,
+                "name": "aдда",
+                "stage": "1",
+                "photo_id": 114,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "41468",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988096",
+            "date": "2026-02-15 06:57:47+00:00",
+            "winner": "1326838",
+            "loser": "1326850",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326838",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326838,
+                "name": "kubfu",
+                "stage": "2",
+                "photo_id": 60,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326850,
+                "name": "Estell",
+                "stage": "1",
+                "photo_id": 16,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988095",
+            "date": "2026-02-15 06:50:04+00:00",
+            "winner": "1326841",
+            "loser": "1326848",
+            "loser_attack": "1",
+            "winner_attack": "5",
+            "attacking_pok_id": "1326848",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326841,
+                "name": "Dana",
+                "stage": "3",
+                "photo_id": 993,
+                "attack": 5,
+                "status": 1,
+                "trainer_id": "49548",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326848,
+                "name": "Alford",
+                "stage": "1",
+                "photo_id": 565,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988094",
+            "date": "2026-02-15 06:49:54+00:00",
+            "winner": "1326841",
+            "loser": "1326847",
+            "loser_attack": "1",
+            "winner_attack": "4",
+            "attacking_pok_id": "1326847",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326841,
+                "name": "Dana",
+                "stage": "3",
+                "photo_id": 993,
+                "attack": 4,
+                "status": 1,
+                "trainer_id": "49548",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326847,
+                "name": "Alice",
+                "stage": "1",
+                "photo_id": 988,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988093",
+            "date": "2026-02-15 06:49:43+00:00",
+            "winner": "1326841",
+            "loser": "1326846",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "1326846",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326841,
+                "name": "Dana",
+                "stage": "3",
+                "photo_id": 993,
+                "attack": 3,
+                "status": 1,
+                "trainer_id": "49548",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326846,
+                "name": "Burdette",
+                "stage": "1",
+                "photo_id": 116,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988092",
+            "date": "2026-02-15 06:49:35+00:00",
+            "winner": "1326841",
+            "loser": "1326845",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "1326845",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326841,
+                "name": "Dana",
+                "stage": "3",
+                "photo_id": 993,
+                "attack": 2,
+                "status": 1,
+                "trainer_id": "49548",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326845,
+                "name": "Ariel",
+                "stage": "1",
+                "photo_id": 48,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988091",
+            "date": "2026-02-15 06:49:26+00:00",
+            "winner": "1326841",
+            "loser": "1326844",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326844",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326841,
+                "name": "Dana",
+                "stage": "3",
+                "photo_id": 993,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "49548",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326844,
+                "name": "Bria",
+                "stage": "1",
+                "photo_id": 547,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988090",
+            "date": "2026-02-15 06:48:47+00:00",
+            "winner": "1326843",
+            "loser": "1326842",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326843",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326843,
+                "name": "Justyn",
+                "stage": "1",
+                "photo_id": 338,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326842,
+                "name": "Kaylin",
+                "stage": "1",
+                "photo_id": 120,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988089",
+            "date": "2026-02-15 06:47:57+00:00",
+            "winner": "1326839",
+            "loser": "1326831",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326839",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326839,
+                "name": "Annalise",
+                "stage": "1",
+                "photo_id": 136,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326831,
+                "name": "Kacey",
+                "stage": "1",
+                "photo_id": 98,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988088",
+            "date": "2026-02-15 06:47:47+00:00",
+            "winner": "1326831",
+            "loser": "1326837",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326837",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326831,
+                "name": "Kacey",
+                "stage": "1",
+                "photo_id": 98,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326837,
+                "name": "Gideon",
+                "stage": "1",
+                "photo_id": 917,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988087",
+            "date": "2026-02-15 06:47:46+00:00",
+            "winner": "1326837",
+            "loser": "1326666",
+            "loser_attack": "3",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326666",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 1326837,
+                "name": "Gideon",
+                "stage": "1",
+                "photo_id": 917,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326666,
+                "name": "togedemaru",
+                "stage": "2",
+                "photo_id": 586,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988086",
+            "date": "2026-02-15 06:47:24+00:00",
+            "winner": "1326836",
+            "loser": "1326832",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326836",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326836,
+                "name": "Tia",
+                "stage": "1",
+                "photo_id": 736,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "55498",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 1326832,
+                "name": "Sylvester",
+                "stage": "1",
+                "photo_id": 977,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988085",
+            "date": "2026-02-15 06:47:09+00:00",
+            "winner": "1326835",
+            "loser": "1326833",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326835",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326835,
+                "name": "Clovis",
+                "stage": "1",
+                "photo_id": 972,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326833,
+                "name": "Jamison",
+                "stage": "1",
+                "photo_id": 146,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988084",
+            "date": "2026-02-15 06:47:02+00:00",
+            "winner": "1326833",
+            "loser": "1326834",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326834",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326833,
+                "name": "Jamison",
+                "stage": "1",
+                "photo_id": 146,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326834,
+                "name": "Rudy",
+                "stage": "1",
+                "photo_id": 409,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988083",
+            "date": "2026-02-15 06:46:24+00:00",
+            "winner": "1326830",
+            "loser": "1326821",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326830",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326830,
+                "name": "Emilia",
+                "stage": "1",
+                "photo_id": 261,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326821,
+                "name": "Zelma",
+                "stage": "1",
+                "photo_id": 298,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988082",
+            "date": "2026-02-15 06:46:04+00:00",
+            "winner": "1326829",
+            "loser": "1326822",
+            "loser_attack": "4",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326829",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326829,
+                "name": "Tyrese",
+                "stage": "1",
+                "photo_id": 537,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326822,
+                "name": "Justice",
+                "stage": "2",
+                "photo_id": 397,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988081",
+            "date": "2026-02-15 06:45:57+00:00",
+            "winner": "1326822",
+            "loser": "1326828",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "1326828",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326822,
+                "name": "Justice",
+                "stage": "2",
+                "photo_id": 397,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326828,
+                "name": "Alanna",
+                "stage": "1",
+                "photo_id": 296,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988080",
+            "date": "2026-02-15 06:45:50+00:00",
+            "winner": "1326822",
+            "loser": "1326827",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "1326827",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326822,
+                "name": "Justice",
+                "stage": "2",
+                "photo_id": 397,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326827,
+                "name": "Laverne",
+                "stage": "1",
+                "photo_id": 724,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988079",
+            "date": "2026-02-15 06:45:29+00:00",
+            "winner": "1326822",
+            "loser": "1326826",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326826",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326822,
+                "name": "Justice",
+                "stage": "2",
+                "photo_id": 397,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326826,
+                "name": "Vergie",
+                "stage": "1",
+                "photo_id": 875,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988078",
+            "date": "2026-02-15 06:45:14+00:00",
+            "winner": "1326825",
+            "loser": "1326823",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326825",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326825,
+                "name": "Kattie",
+                "stage": "1",
+                "photo_id": 410,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326823,
+                "name": "Pearlie",
+                "stage": "1",
+                "photo_id": 528,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988077",
+            "date": "2026-02-15 06:44:01+00:00",
+            "winner": "1326823",
+            "loser": "1326824",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326824",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326823,
+                "name": "Pearlie",
+                "stage": "1",
+                "photo_id": 528,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326824,
+                "name": "Edwina",
+                "stage": "1",
+                "photo_id": 164,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988076",
+            "date": "2026-02-15 06:42:59+00:00",
+            "winner": "1326819",
+            "loser": "1326804",
+            "loser_attack": "7",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326819",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326819,
+                "name": "Larissa",
+                "stage": "1",
+                "photo_id": 100,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326804,
+                "name": "Alvis",
+                "stage": "3",
+                "photo_id": 428,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988075",
+            "date": "2026-02-15 06:42:48+00:00",
+            "winner": "1326804",
+            "loser": "1326818",
+            "loser_attack": "1",
+            "winner_attack": "6",
+            "attacking_pok_id": "1326818",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326804,
+                "name": "Alvis",
+                "stage": "3",
+                "photo_id": 428,
+                "attack": 6,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326818,
+                "name": "Ashtyn",
+                "stage": "1",
+                "photo_id": 869,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988074",
+            "date": "2026-02-15 06:42:41+00:00",
+            "winner": "1326804",
+            "loser": "1326817",
+            "loser_attack": "1",
+            "winner_attack": "5",
+            "attacking_pok_id": "1326817",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326804,
+                "name": "Alvis",
+                "stage": "3",
+                "photo_id": 428,
+                "attack": 5,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326817,
+                "name": "Mireille",
+                "stage": "1",
+                "photo_id": 132,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988073",
+            "date": "2026-02-15 06:42:35+00:00",
+            "winner": "1326804",
+            "loser": "1326816",
+            "loser_attack": "1",
+            "winner_attack": "4",
+            "attacking_pok_id": "1326816",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326804,
+                "name": "Alvis",
+                "stage": "3",
+                "photo_id": 428,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326816,
+                "name": "Shayna",
+                "stage": "1",
+                "photo_id": 588,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988072",
+            "date": "2026-02-15 06:42:28+00:00",
+            "winner": "1326804",
+            "loser": "1326815",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "1326815",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326804,
+                "name": "Alvis",
+                "stage": "3",
+                "photo_id": 428,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326815,
+                "name": "Damaris",
+                "stage": "1",
+                "photo_id": 664,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988071",
+            "date": "2026-02-15 06:42:19+00:00",
+            "winner": "1326804",
+            "loser": "1326814",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "1326814",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326804,
+                "name": "Alvis",
+                "stage": "3",
+                "photo_id": 428,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326814,
+                "name": "Monica",
+                "stage": "1",
+                "photo_id": 273,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988070",
+            "date": "2026-02-15 06:42:06+00:00",
+            "winner": "1326804",
+            "loser": "1326813",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326813",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326804,
+                "name": "Alvis",
+                "stage": "3",
+                "photo_id": 428,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326813,
+                "name": "Nia",
+                "stage": "1",
+                "photo_id": 661,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988069",
+            "date": "2026-02-15 06:41:54+00:00",
+            "winner": "1326812",
+            "loser": "1326805",
+            "loser_attack": "4",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326812",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326812,
+                "name": "Manuela",
+                "stage": "1",
+                "photo_id": 828,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326805,
+                "name": "Dorris",
+                "stage": "2",
+                "photo_id": 514,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988068",
+            "date": "2026-02-15 06:41:47+00:00",
+            "winner": "1326805",
+            "loser": "1326811",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "1326811",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326805,
+                "name": "Dorris",
+                "stage": "2",
+                "photo_id": 514,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326811,
+                "name": "Bret",
+                "stage": "1",
+                "photo_id": 662,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988067",
+            "date": "2026-02-15 06:41:40+00:00",
+            "winner": "1326805",
+            "loser": "1326810",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "1326810",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326805,
+                "name": "Dorris",
+                "stage": "2",
+                "photo_id": 514,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326810,
+                "name": "Hadley",
+                "stage": "1",
+                "photo_id": 321,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988066",
+            "date": "2026-02-15 06:41:28+00:00",
+            "winner": "1326805",
+            "loser": "1326809",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326809",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326805,
+                "name": "Dorris",
+                "stage": "2",
+                "photo_id": 514,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326809,
+                "name": "Jeremie",
+                "stage": "1",
+                "photo_id": 878,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988065",
+            "date": "2026-02-15 06:41:06+00:00",
+            "winner": "1326808",
+            "loser": "1326806",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326808",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326808,
+                "name": "Thea",
+                "stage": "1",
+                "photo_id": 161,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326806,
+                "name": "Scot",
+                "stage": "1",
+                "photo_id": 976,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988064",
+            "date": "2026-02-15 06:38:39+00:00",
+            "winner": "1326803",
+            "loser": "1326797",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326803",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326803,
+                "name": "Odie",
+                "stage": "1",
+                "photo_id": 899,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326797,
+                "name": "Kay",
+                "stage": "1",
+                "photo_id": 620,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988063",
+            "date": "2026-02-15 06:38:20+00:00",
+            "winner": "1326802",
+            "loser": "1326798",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326802",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326802,
+                "name": "Brittany",
+                "stage": "1",
+                "photo_id": 852,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326798,
+                "name": "Kristian",
+                "stage": "1",
+                "photo_id": 677,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988062",
+            "date": "2026-02-15 06:37:57+00:00",
+            "winner": "1326801",
+            "loser": "1326799",
+            "loser_attack": "3",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326801",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326801,
+                "name": "Charlotte",
+                "stage": "1",
+                "photo_id": 622,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326799,
+                "name": "Conner",
+                "stage": "2",
+                "photo_id": 846,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988061",
+            "date": "2026-02-15 06:37:49+00:00",
+            "winner": "1326799",
+            "loser": "1326800",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "1326800",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326799,
+                "name": "Conner",
+                "stage": "2",
+                "photo_id": 846,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326800,
+                "name": "Mylene",
+                "stage": "1",
+                "photo_id": 868,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988060",
+            "date": "2026-02-15 06:37:45+00:00",
+            "winner": "1326799",
+            "loser": "1326725",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326725",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 1326799,
+                "name": "Conner",
+                "stage": "2",
+                "photo_id": 846,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326725,
+                "name": "lilligant",
+                "stage": "1",
+                "photo_id": 819,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988059",
+            "date": "2026-02-15 06:37:18+00:00",
+            "winner": "1326796",
+            "loser": "1326790",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326796",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326796,
+                "name": "Hillard",
+                "stage": "1",
+                "photo_id": 619,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326790,
+                "name": "Kellen",
+                "stage": "1",
+                "photo_id": 228,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988058",
+            "date": "2026-02-15 06:37:10+00:00",
+            "winner": "1326790",
+            "loser": "1326795",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326795",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326790,
+                "name": "Kellen",
+                "stage": "1",
+                "photo_id": 228,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326795,
+                "name": "Winifred",
+                "stage": "1",
+                "photo_id": 199,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988057",
+            "date": "2026-02-15 06:36:50+00:00",
+            "winner": "1326794",
+            "loser": "1326791",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326794",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326794,
+                "name": "Charles",
+                "stage": "1",
+                "photo_id": 389,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326791,
+                "name": "Zack",
+                "stage": "1",
+                "photo_id": 741,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988056",
+            "date": "2026-02-15 06:36:37+00:00",
+            "winner": "1326793",
+            "loser": "1326792",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326793",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326793,
+                "name": "Kylee",
+                "stage": "1",
+                "photo_id": 417,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326792,
+                "name": "Donnell",
+                "stage": "1",
+                "photo_id": 824,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988055",
+            "date": "2026-02-15 06:36:27+00:00",
+            "winner": "1326792",
+            "loser": "1326789",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326789",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326792,
+                "name": "Donnell",
+                "stage": "1",
+                "photo_id": 824,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326789,
+                "name": "Camilla",
+                "stage": "1",
+                "photo_id": 90,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988054",
+            "date": "2026-02-15 06:35:22+00:00",
+            "winner": "1326782",
+            "loser": "1326744",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326782",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326782,
+                "name": "May",
+                "stage": "1",
+                "photo_id": 678,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326744,
+                "name": "Haylee",
+                "stage": "1",
+                "photo_id": 158,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988053",
+            "date": "2026-02-15 06:35:03+00:00",
+            "winner": "1326748",
+            "loser": "1326745",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326748",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326748,
+                "name": "Emile",
+                "stage": "1",
+                "photo_id": 671,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326745,
+                "name": "Quinn",
+                "stage": "1",
+                "photo_id": 706,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988052",
+            "date": "2026-02-15 06:34:48+00:00",
+            "winner": "1326747",
+            "loser": "1326746",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326747",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326747,
+                "name": "Olen",
+                "stage": "1",
+                "photo_id": 621,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326746,
+                "name": "Kellie",
+                "stage": "1",
+                "photo_id": 539,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988051",
+            "date": "2026-02-15 06:34:41+00:00",
+            "winner": "1326746",
+            "loser": "1326743",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326743",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326746,
+                "name": "Kellie",
+                "stage": "1",
+                "photo_id": 539,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326743,
+                "name": "Reanna",
+                "stage": "1",
+                "photo_id": 690,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988050",
+            "date": "2026-02-15 06:33:52+00:00",
+            "winner": "1326742",
+            "loser": "1326733",
+            "loser_attack": "7",
+            "winner_attack": "1",
+            "attacking_pok_id": "1326742",
+            "trainer_winner_id": "55498",
+            "trainer_loser_id": "49548",
+            "winner_pokemon": {
+                "id": 1326742,
+                "name": "Greta",
+                "stage": "1",
+                "photo_id": 374,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326733,
+                "name": "Paige",
+                "stage": "3",
+                "photo_id": 445,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988049",
+            "date": "2026-02-15 06:33:46+00:00",
+            "winner": "1326733",
+            "loser": "1326741",
+            "loser_attack": "1",
+            "winner_attack": "6",
+            "attacking_pok_id": "1326741",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326733,
+                "name": "Paige",
+                "stage": "3",
+                "photo_id": 445,
+                "attack": 6,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326741,
+                "name": "Edward",
+                "stage": "1",
+                "photo_id": 362,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988048",
+            "date": "2026-02-15 06:33:40+00:00",
+            "winner": "1326733",
+            "loser": "1326740",
+            "loser_attack": "1",
+            "winner_attack": "5",
+            "attacking_pok_id": "1326740",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326733,
+                "name": "Paige",
+                "stage": "3",
+                "photo_id": 445,
+                "attack": 5,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326740,
+                "name": "Troy",
+                "stage": "1",
+                "photo_id": 882,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "988047",
+            "date": "2026-02-15 06:33:33+00:00",
+            "winner": "1326733",
+            "loser": "1326739",
+            "loser_attack": "1",
+            "winner_attack": "4",
+            "attacking_pok_id": "1326739",
+            "trainer_winner_id": "49548",
+            "trainer_loser_id": "55498",
+            "winner_pokemon": {
+                "id": 1326733,
+                "name": "Paige",
+                "stage": "3",
+                "photo_id": 445,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "49548",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 1326739,
+                "name": "Tyra",
+                "stage": "1",
+                "photo_id": 458,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "55498",
+                "in_pokeball": 0
+            }
+        }
+    ],
+    "next_page": true,
+    "pagination": {
+        "page": null,
+        "per_page": 60,
+        "total": 34445,
+        "total_pages": 575
+    }
+}

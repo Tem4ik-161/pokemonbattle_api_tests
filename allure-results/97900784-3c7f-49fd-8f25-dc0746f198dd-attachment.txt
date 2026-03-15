@@ -1,0 +1,947 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/trainers?city=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Mar 2026 16:27:03 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "12029",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "3ce9efb56dfafec0d45b4667234b73e3"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "59448",
+            "trainer_name": "Такеши",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "Москва"
+        },
+        {
+            "id": "59447",
+            "trainer_name": "Итан",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59446",
+            "trainer_name": "Вайолет",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "Москва"
+        },
+        {
+            "id": "59445",
+            "trainer_name": "Линда",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "Москва"
+        },
+        {
+            "id": "59444",
+            "trainer_name": "Синтия",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "Москва"
+        },
+        {
+            "id": "59443",
+            "trainer_name": "Квентин",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "Москва"
+        },
+        {
+            "id": "59442",
+            "trainer_name": "Кейт",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "Москва"
+        },
+        {
+            "id": "59441",
+            "trainer_name": "Кайо",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 6,
+            "city": "Москва"
+        },
+        {
+            "id": "59440",
+            "trainer_name": "Моника",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "Москва"
+        },
+        {
+            "id": "59439",
+            "trainer_name": "Грин",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Москва"
+        },
+        {
+            "id": "59438",
+            "trainer_name": "Лана",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351377",
+                    "name": "skiploom",
+                    "stage": "1",
+                    "photo_id": 635,
+                    "attack": 1,
+                    "trainer_id": "59438",
+                    "status": 1,
+                    "in_pokeball": 1
+                },
+                {
+                    "id": "1351378",
+                    "name": "swoobat",
+                    "stage": "1",
+                    "photo_id": 866,
+                    "attack": 1,
+                    "trainer_id": "59438",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "Москва"
+        },
+        {
+            "id": "59437",
+            "trainer_name": "Райан",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351374",
+                    "name": "wailord",
+                    "stage": "1",
+                    "photo_id": 26,
+                    "attack": 1,
+                    "trainer_id": "59437",
+                    "status": 1,
+                    "in_pokeball": 1
+                },
+                {
+                    "id": "1351375",
+                    "name": "omanyte",
+                    "stage": "1",
+                    "photo_id": 237,
+                    "attack": 1,
+                    "trainer_id": "59437",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "Москва"
+        },
+        {
+            "id": "59436",
+            "trainer_name": "София",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351372",
+                    "name": "poochyena",
+                    "stage": "1",
+                    "photo_id": 863,
+                    "attack": 1,
+                    "trainer_id": "59436",
+                    "status": 1,
+                    "in_pokeball": 1
+                },
+                {
+                    "id": "1351373",
+                    "name": "thundurus incarnate",
+                    "stage": "1",
+                    "photo_id": 52,
+                    "attack": 1,
+                    "trainer_id": "59436",
+                    "status": 1,
+                    "in_pokeball": 1
+                },
+                {
+                    "id": "1351371",
+                    "name": "staryu",
+                    "stage": "1",
+                    "photo_id": 562,
+                    "attack": 1,
+                    "trainer_id": "59436",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59434",
+            "trainer_name": "Пола",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "Москва"
+        },
+        {
+            "id": "59433",
+            "trainer_name": "Алекса",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "Москва"
+        },
+        {
+            "id": "59432",
+            "trainer_name": "Рэйчел",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59431",
+            "trainer_name": "Райан",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "Москва"
+        },
+        {
+            "id": "59430",
+            "trainer_name": "Эш Кетчум",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "Москва"
+        },
+        {
+            "id": "59429",
+            "trainer_name": "Элио",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Москва"
+        },
+        {
+            "id": "59428",
+            "trainer_name": "Серена",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "Москва"
+        },
+        {
+            "id": "59427",
+            "trainer_name": "Изабель",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "Москва"
+        },
+        {
+            "id": "59426",
+            "trainer_name": "Серена",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59425",
+            "trainer_name": "Майя",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "Москва"
+        },
+        {
+            "id": "59424",
+            "trainer_name": "Райан",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351317",
+                    "name": "carvanha",
+                    "stage": "2",
+                    "photo_id": 372,
+                    "attack": 3,
+                    "trainer_id": "59424",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59423",
+            "trainer_name": "Вайолет",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351313",
+                    "name": "wobbuffet",
+                    "stage": "1",
+                    "photo_id": 486,
+                    "attack": 2,
+                    "trainer_id": "59423",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "Москва"
+        },
+        {
+            "id": "59422",
+            "trainer_name": "Сельена",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59421",
+            "trainer_name": "Клемонт",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "Москва"
+        },
+        {
+            "id": "59420",
+            "trainer_name": "Гузма",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "Москва"
+        },
+        {
+            "id": "59419",
+            "trainer_name": "Крис",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "Москва"
+        },
+        {
+            "id": "59418",
+            "trainer_name": "Джеймс",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "Москва"
+        },
+        {
+            "id": "59417",
+            "trainer_name": "Гузма",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "Москва"
+        },
+        {
+            "id": "59416",
+            "trainer_name": "Хильда",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "Москва"
+        },
+        {
+            "id": "59415",
+            "trainer_name": "Лилли",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "Москва"
+        },
+        {
+            "id": "59414",
+            "trainer_name": "Вера",
+            "level": "2",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "Москва"
+        },
+        {
+            "id": "59413",
+            "trainer_name": "Нейт",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Москва"
+        },
+        {
+            "id": "59412",
+            "trainer_name": "Алан",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351252",
+                    "name": "jellicent",
+                    "stage": "2",
+                    "photo_id": 67,
+                    "attack": 3,
+                    "trainer_id": "59412",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 6,
+            "city": "Москва"
+        },
+        {
+            "id": "59411",
+            "trainer_name": "Тара",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "Москва"
+        },
+        {
+            "id": "59410",
+            "trainer_name": "Гузма",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351245",
+                    "name": "chatot",
+                    "stage": "2",
+                    "photo_id": 998,
+                    "attack": 3,
+                    "trainer_id": "59410",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 7,
+            "city": "Москва"
+        },
+        {
+            "id": "59409",
+            "trainer_name": "Бьянка",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1351242",
+                    "name": "nidoran m",
+                    "stage": "2",
+                    "photo_id": 609,
+                    "attack": 3,
+                    "trainer_id": "59409",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 7,
+            "city": "Москва"
+        },
+        {
+            "id": "59407",
+            "trainer_name": "Синтия",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 7,
+            "city": "Москва"
+        },
+        {
+            "id": "59406",
+            "trainer_name": "Оскар",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "Москва"
+        },
+        {
+            "id": "59405",
+            "trainer_name": "Лана",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "Москва"
+        },
+        {
+            "id": "59404",
+            "trainer_name": "Элла",
+            "level": "4",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "Москва"
+        },
+        {
+            "id": "59403",
+            "trainer_name": "Лукас",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "Москва"
+        },
+        {
+            "id": "59402",
+            "trainer_name": "Джесси",
+            "level": "2",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59401",
+            "trainer_name": "Тревор",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Москва"
+        },
+        {
+            "id": "59400",
+            "trainer_name": "Леон",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "Москва"
+        },
+        {
+            "id": "59399",
+            "trainer_name": "Сельена",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "Москва"
+        },
+        {
+            "id": "59398",
+            "trainer_name": "Зак",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Москва"
+        },
+        {
+            "id": "59397",
+            "trainer_name": "Пейтон",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "Москва"
+        },
+        {
+            "id": "59396",
+            "trainer_name": "Леон",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 6,
+            "city": "Москва"
+        },
+        {
+            "id": "59395",
+            "trainer_name": "Зак",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [
+                {
+                    "id": "1350978",
+                    "name": "furfrou",
+                    "stage": "2",
+                    "photo_id": 384,
+                    "attack": 3,
+                    "trainer_id": "59395",
+                    "status": 1,
+                    "in_pokeball": 1
+                }
+            ],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "Москва"
+        },
+        {
+            "id": "59394",
+            "trainer_name": "Тестовый",
+            "level": "1",
+            "pokemons": [
+                6
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "Москва"
+        },
+        {
+            "id": "59393",
+            "trainer_name": "Барри",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "Москва"
+        },
+        {
+            "id": "59392",
+            "trainer_name": "Серена",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "Москва"
+        },
+        {
+            "id": "59391",
+            "trainer_name": "Гузма",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "Москва"
+        },
+        {
+            "id": "59390",
+            "trainer_name": "Хау",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "Москва"
+        },
+        {
+            "id": "59389",
+            "trainer_name": "Элио",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Москва"
+        },
+        {
+            "id": "59388",
+            "trainer_name": "Лев",
+            "level": "1",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 8,
+            "city": "Москва"
+        },
+        {
+            "id": "59387",
+            "trainer_name": "Кейси",
+            "level": "2",
+            "pokemons": [
+                3
+            ],
+            "pokemons_in_pokeballs": [],
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "Москва"
+        }
+    ],
+    "next_page": true
+}

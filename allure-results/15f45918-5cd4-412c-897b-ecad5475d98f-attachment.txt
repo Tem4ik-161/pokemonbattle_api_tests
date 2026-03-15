@@ -1,0 +1,32 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons/1326863
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:21:43 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "122",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "b5f9efd72975f6a5f71028fdaabf8bf2"
+}
+Body: {
+    "id": "1326863",
+    "name": "Winner one",
+    "stage": "1",
+    "photo_id": 103,
+    "attack": 2,
+    "trainer_id": "50711",
+    "status": 1,
+    "in_pokeball": 1
+}

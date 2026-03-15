@@ -1,0 +1,28 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "41",
+    "Content-Type": "application/json"
+}
+Body:"{\"pokemon_id\": \"1351431\", \"name\": \"Pika\"}"
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Mar 2026 16:27:02 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "88",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "43738c3bb39aa2ddbde54b064aa85431"
+}
+Body: {
+    "message": "Информация о покемоне обновлена",
+    "id": "1351431"
+}

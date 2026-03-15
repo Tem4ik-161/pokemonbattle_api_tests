@@ -1,0 +1,298 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons?in_pokeball=1&per_page=60
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sat, 14 Feb 2026 10:38:28 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "3286",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "7f9047641926861421b73758ee92082d"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "1325999",
+            "name": "Winner one",
+            "stage": "1",
+            "photo_id": 489,
+            "attack": 1,
+            "trainer_id": "50711",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325939",
+            "name": "oranguru",
+            "stage": "1",
+            "photo_id": 135,
+            "attack": 1,
+            "trainer_id": "55833",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325938",
+            "name": "sandshrew",
+            "stage": "1",
+            "photo_id": 415,
+            "attack": 1,
+            "trainer_id": "55833",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325936",
+            "name": "skitty",
+            "stage": "1",
+            "photo_id": 482,
+            "attack": 1,
+            "trainer_id": "55832",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325935",
+            "name": "caterpie",
+            "stage": "1",
+            "photo_id": 237,
+            "attack": 1,
+            "trainer_id": "55832",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325934",
+            "name": "beheeyem",
+            "stage": "1",
+            "photo_id": 834,
+            "attack": 1,
+            "trainer_id": "55832",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325930",
+            "name": "flamigo",
+            "stage": "2",
+            "photo_id": 161,
+            "attack": 3,
+            "trainer_id": "33560",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325921",
+            "name": "Frida",
+            "stage": "2",
+            "photo_id": 812,
+            "attack": 4,
+            "trainer_id": "52163",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325876",
+            "name": "Tomas",
+            "stage": "2",
+            "photo_id": 809,
+            "attack": 3,
+            "trainer_id": "55498",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325797",
+            "name": "woobat",
+            "stage": "1",
+            "photo_id": 932,
+            "attack": 2,
+            "trainer_id": "55831",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325768",
+            "name": "mew",
+            "stage": "2",
+            "photo_id": 449,
+            "attack": 3,
+            "trainer_id": "55821",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325766",
+            "name": "sinistea",
+            "stage": "1",
+            "photo_id": 46,
+            "attack": 2,
+            "trainer_id": "55820",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325140",
+            "name": "Булочка",
+            "stage": "1",
+            "photo_id": 2,
+            "attack": 2,
+            "trainer_id": "52163",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325026",
+            "name": "geodude",
+            "stage": "3",
+            "photo_id": 626,
+            "attack": 7,
+            "trainer_id": "35804",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1325022",
+            "name": "thievul",
+            "stage": "2",
+            "photo_id": 248,
+            "attack": 3,
+            "trainer_id": "33560",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324978",
+            "name": "hatenna",
+            "stage": "2",
+            "photo_id": 370,
+            "attack": 4,
+            "trainer_id": "55713",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324971",
+            "name": "Nico",
+            "stage": "2",
+            "photo_id": 92,
+            "attack": 3,
+            "trainer_id": "50815",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324636",
+            "name": "Guts",
+            "stage": "2",
+            "photo_id": 865,
+            "attack": 3,
+            "trainer_id": "53607",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324631",
+            "name": "herdier",
+            "stage": "2",
+            "photo_id": 741,
+            "attack": 3,
+            "trainer_id": "55660",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324592",
+            "name": "Jeff",
+            "stage": "3",
+            "photo_id": 491,
+            "attack": 5,
+            "trainer_id": "51945",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324544",
+            "name": "avalugg",
+            "stage": "2",
+            "photo_id": 319,
+            "attack": 3,
+            "trainer_id": "41468",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324541",
+            "name": "Leta",
+            "stage": "3",
+            "photo_id": 877,
+            "attack": 5,
+            "trainer_id": "49039",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324470",
+            "name": "Brett",
+            "stage": "3",
+            "photo_id": 877,
+            "attack": 7,
+            "trainer_id": "49039",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1324460",
+            "name": "sunflora",
+            "stage": "3",
+            "photo_id": 80,
+            "attack": 7,
+            "trainer_id": "55640",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1322334",
+            "name": "Quincy",
+            "stage": "3",
+            "photo_id": 875,
+            "attack": 7,
+            "trainer_id": "55250",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1312844",
+            "name": "Fernando",
+            "stage": "2",
+            "photo_id": 714,
+            "attack": 4,
+            "trainer_id": "51943",
+            "status": 1,
+            "in_pokeball": 1
+        },
+        {
+            "id": "1293111",
+            "name": "Пирожинка",
+            "stage": "2",
+            "photo_id": 869,
+            "attack": 3,
+            "trainer_id": "50427",
+            "status": 1,
+            "in_pokeball": 1
+        }
+    ],
+    "next_page": false
+}

@@ -1,0 +1,28 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons/knockout
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "25",
+    "Content-Type": "application/json"
+}
+Body:"{\"pokemon_id\": \"1326858\"}"
+
+Response: 
+Status code: 400
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:19:29 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "75",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "2c0c45ed766388d614193a403d016ca0"
+}
+Body: {
+    "status": "error",
+    "message": "Лимит запросов превышен"
+}

@@ -1,0 +1,27 @@
+Request:
+URL: https://lavka.pokemonbattle.ru/cancel_premium
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "0"
+}
+Body:null
+
+Response: 
+Status code: 400
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Mar 2026 16:26:59 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "71",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "b2635c036519e0c2862565075fdcb78"
+}
+Body: {
+    "status": "error",
+    "message": "Подписка уже отменена"
+}

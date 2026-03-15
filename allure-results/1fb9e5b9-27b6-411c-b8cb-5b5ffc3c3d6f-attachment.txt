@@ -1,0 +1,32 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons/1326864
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:21:47 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "116",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "15f2395366c92b30f7dc51e3c5938dbf"
+}
+Body: {
+    "id": "1326864",
+    "name": "Pika",
+    "stage": "1",
+    "photo_id": 755,
+    "attack": 1,
+    "trainer_id": "50711",
+    "status": 1,
+    "in_pokeball": 0
+}

@@ -1,0 +1,28 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/pokemons
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b",
+    "Content-Length": "37",
+    "Content-Type": "application/json"
+}
+Body:"{\"name\": \"JIuka4yy1\", \"photo_id\": -1}"
+
+Response: 
+Status code: 201
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 15 Feb 2026 08:22:43 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "56",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "5765fd3946fa7b4593ddf7662653fdfa"
+}
+Body: {
+    "message": "Покемон создан",
+    "id": "1326866"
+}

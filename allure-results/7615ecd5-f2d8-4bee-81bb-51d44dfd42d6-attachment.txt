@@ -1,0 +1,35 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/trainers/50711
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "6f1cbc7e6f3af5fefc1108db3efc9e5b"
+}
+Body:null
+
+Response: 
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sat, 14 Feb 2026 10:38:33 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "170",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "62a4a1d50271829d97e7c66ba8f4449"
+}
+Body: {
+    "id": "50711",
+    "trainer_name": "Rock-star",
+    "level": "5",
+    "pokemons": [
+        166
+    ],
+    "pokemons_in_pokeballs": [],
+    "is_premium": false,
+    "premium_duration": 0,
+    "avatar_id": 8,
+    "city": "Vice City"
+}
